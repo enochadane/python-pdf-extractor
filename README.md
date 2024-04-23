@@ -15,11 +15,13 @@ Before installing the application, ensure that you have the following prerequisi
 
 2. Navigate to the project directory.
 
-    ```cd ic-python-pdf-extractor
+    ```
+    cd ic-python-pdf-extractor
+    ```
 
 3. Install the required Python packages using pip and the requirements.txt file.
 
-    ```pip install -r requirements.txt
+    ```pip install -r requirements.txt```
 
 
 # Install Tesseract OCR
