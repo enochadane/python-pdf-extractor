@@ -1,10 +1,7 @@
 from flask import Flask, request, jsonify
 import base64
-from io import BytesIO
-from pdfminer.high_level import extract_pages, extract_text
 from pdf2image import convert_from_bytes
 from pytesseract import image_to_string
-from PIL import Image
 
 app = Flask(__name__)
 
