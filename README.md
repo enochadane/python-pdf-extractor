@@ -34,3 +34,8 @@ Before installing the application, ensure that you have the following prerequisi
 sudo apt install tesseract-ocr
 sudo apt install libtesseract-dev
 ```
+
+2. Install poppler
+```
+apt-get install poppler-utils
+```
